@@ -1,0 +1,6 @@
+node_modules
+build-chrome
+build-firefox
+release
+*.log
+package-lock.json

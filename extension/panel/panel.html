@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Job Finder</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <header class="top">
+    <img src="../icons/icon-32.png" width="22" height="22" alt="">
+    <strong>Job Finder</strong>
+    <nav role="tablist" aria-label="Sections">
+      <button role="tab" data-tab="find" aria-selected="true">Similar jobs</button>
+      <button role="tab" data-tab="saved" aria-selected="false">Saved <span id="savedCount" class="count">0</span></button>
+      <button role="tab" data-tab="settings" aria-selected="false" title="Settings" aria-label="Settings">⚙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="tab-find" class="tab">
+      <div id="status" class="status" role="status"></div>
+
+      <div class="card job">
+        <label class="lbl" for="title">Job title</label>
+        <input id="title" type="text" placeholder="e.g. Data Analyst" autocomplete="off">
+        <div class="row2">
+          <div><label class="lbl" for="location">Location</label><input id="location" type="text" placeholder="City, State" autocomplete="off"></div>
+          <div><label class="lbl" for="company">Company</label><input id="company" type="text" placeholder="(optional)" autocomplete="off"></div>
+        </div>
+        <div class="meta" id="detectMeta"></div>
+        <div class="actions">
+          <button id="rescan" class="btn ghost" type="button">Scan this page again</button>
+          <button id="saveJob" class="btn" type="button">☆ Save this job</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="lbl">Also search related titles</div>
+        <div id="related" class="chips"></div>
+        <form id="addTitleForm" class="inline">
+          <input id="addTitle" type="text" placeholder="Add another title" autocomplete="off" aria-label="Add another title">
+          <button class="btn ghost" type="submit">Add</button>
+        </form>
+      </div>
+
+      <div class="card filters">
+        <label class="check"><input id="remote" type="checkbox"> Remote only</label>
+        <div class="seg" role="radiogroup" aria-label="Posted">
+          <span class="lbl inline-lbl">Posted</span>
+          <label><input type="radio" name="posted" value="any" checked> Any time</label>
+          <label><input type="radio" name="posted" value="24h"> 24 hours</label>
+          <label><input type="radio" name="posted" value="7d"> 7 days</label>
+        </div>
+        <details>
+          <summary>Job boards (<span id="boardCount">0</span>)</summary>
+          <div id="boards" class="boards"></div>
+        </details>
+      </div>
+
+      <div class="openall">
+        <button id="openAll" class="btn primary" type="button">Open top 5 in new tabs</button>
+        <span class="hint">Opens search pages only. You still choose and apply yourself.</span>
+      </div>
+
+      <div id="links" class="links" aria-live="polite"></div>
+    </section>
+
+    <section id="tab-saved" class="tab" hidden>
+      <div class="savedbar">
+        <button id="exportCsv" class="btn" type="button">Export CSV</button>
+        <button id="exportTracker" class="btn" type="button" title="A file the free Job Application Tracker can open">Tracker file</button>
+        <button id="clearSaved" class="btn ghost danger" type="button">Clear all</button>
+      </div>
+      <p class="hint">Saved jobs stay in this browser only. The CSV opens in any spreadsheet and uses the same columns as the free Job Application Tracker. The tracker file opens in that tracker (Menu → Open a backup); opening it there replaces what is on its board, so use it to start a board or merge by hand.</p>
+      <div id="savedList"></div>
+    </section>
+
+    <section id="tab-settings" class="tab" hidden>
+      <div class="card">
+        <label class="lbl" for="openLimit">“Open top” limit</label>
+        <input id="openLimit" type="number" min="1" max="10" value="5">
+        <p class="hint">Between 1 and 10 tabs at a time.</p>
+      </div>
+      <div class="card">
+        <label class="check"><input id="autoBadge" type="checkbox"> Show a small “Similar jobs” button on job sites automatically</label>
+        <p class="hint">Off by default. Turning it on asks your browser for permission to read pages on common job sites only (Greenhouse, Lever, Workday, Ashby, SmartRecruiters, iCIMS, Indeed, LinkedIn). Without it, Job Finder reads a page only when you click its toolbar button.</p>
+      </div>
+      <div class="card">
+        <div class="lbl">Privacy</div>
+        <p class="hint">No accounts, no analytics, no tracking, no remote code. Job Finder never reads search results, never fills in or submits applications, and never sends anything anywhere. Saved jobs live in your browser’s local storage until you delete them.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="../lib/links.js"></script>
+  <script src="../lib/saved.js"></script>
+  <script src="panel.js"></script>
+</body>
+</html>

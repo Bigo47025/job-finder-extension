@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Job Finder: Similar Jobs",
+  "short_name": "Job Finder",
+  "version": "1.0.0",
+  "description": "On a job posting, get one-click searches for similar jobs on other job boards. No tracking, no auto-apply.",
+  "homepage_url": "https://bigo47025.github.io/job-finder-extension/",
+  "icons": { "16": "icons/icon-16.png", "32": "icons/icon-32.png", "48": "icons/icon-48.png", "128": "icons/icon-128.png" },
+  "action": {
+    "default_title": "Find similar jobs",
+    "default_icon": { "16": "icons/icon-16.png", "32": "icons/icon-32.png", "48": "icons/icon-48.png" }
+  },
+  "side_panel": { "default_path": "panel/panel.html" },
+  "background": { "service_worker": "background/background.js" },
+  "permissions": ["activeTab", "scripting", "storage", "sidePanel"],
+  "optional_host_permissions": [
+    "*://*.greenhouse.io/*", "*://jobs.lever.co/*", "*://*.myworkdayjobs.com/*", "*://jobs.ashbyhq.com/*",
+    "*://jobs.smartrecruiters.com/*", "*://*.icims.com/*", "*://*.indeed.com/*", "*://www.linkedin.com/jobs/*"
+  ],
+  "minimum_chrome_version": "116",
+  "content_security_policy": { "extension_pages": "script-src 'self'; object-src 'self'" }
+}

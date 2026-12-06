@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Job Finder: a free browser extension that finds similar jobs</title>
+  <meta name="description" content="A free Chrome, Edge and Firefox extension. On a job posting, it reads the title and location and gives you one-click searches for similar jobs on LinkedIn, Indeed, Google, ZipRecruiter, Glassdoor, USAJOBS and remote boards. No tracking, no auto-apply.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Job Finder: similar jobs, one click away">
+  <meta property="og:description" content="A free browser extension: on any job posting, get one-click searches for similar jobs on the big job boards. No tracking, no auto-apply.">
+  <meta property="og:url" content="https://bigo47025.github.io/job-finder-extension/">
+  <meta property="og:image" content="https://bigo47025.github.io/job-finder-extension/docs/social-preview.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#4f46e5">
+  <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/icon-128.png">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="./"><span class="mark"><img src="assets/img/icon.svg" alt="" width="30" height="30"></span><span>Job Finder<small>Free career toolkit</small></span></a>
+  <span class="spacer"></span>
+  <nav class="actions">
+    <a class="btn ghost" href="#how">How it works</a>
+    <a class="btn ghost" href="#install">Install</a>
+    <a class="btn ghost" href="privacy.html">Privacy</a>
+    <a class="btn primary" href="https://github.com/Bigo47025/job-finder-extension/releases/latest">Download</a>
+  </nav>
+</header>
+<main id="main">
+  <div class="wrap hero">
+    <div>
+      <h1>Applying for one job? Find five more like it.</h1>
+      <p class="lead">Job Finder is a free extension for Chrome, Edge and Firefox. Open a job posting, click the toolbar button, and a side panel shows ready-made searches for the same role, and related titles, on the big job boards. You pick, you apply.</p>
+      <div class="cta">
+        <a class="btn primary lg" href="#install">Install it (2 minutes)</a>
+        <a class="btn lg" href="#demo">Try the panel here</a>
+      </div>
+      <div class="badges">
+        <span class="pill ok">No tracking</span><span class="pill ok">No auto-apply</span><span class="pill ok">No account</span><span class="pill ok">Open source (MIT)</span>
+      </div>
+    </div>
+    <div class="hero-shot"><img src="docs/hero-plain.png" alt="A job posting with the Job Finder side panel open, listing similar-job searches on several job boards" width="1280" height="800"></div>
+  </div>
+
+  <section class="block" id="how"><div class="wrap">
+    <h2>How it works</h2>
+    <p class="sub">Job Finder only reads the page you are on, only when you ask, and only to get the job title, company and location. Then it builds search links. It never reads the results or applies for you.</p>
+    <div class="features">
+      <div class="card feature"><div class="ic">◎</div><h3>Spots the job</h3><p>Reads the job details sites publish for search engines first, then the layouts of common hiring systems (Greenhouse, Lever, Workday, Ashby, SmartRecruiters, iCIMS) and job boards (Indeed, LinkedIn), then the page title.</p></div>
+      <div class="card feature"><div class="ic">⇄</div><h3>Suggests related titles</h3><p>“Data Analyst” also searches “Business Intelligence Analyst” and “Reporting Analyst.” A built-in list covers 50+ common job families, from nursing to forklift operator. Add your own titles too.</p></div>
+      <div class="card feature"><div class="ic">↗</div><h3>One-click searches</h3><p>Links for each board, with remote-only and posted-in-the-last-24-hours or 7-days filters where the board supports them. “Open top 5” opens a few at once (you set the limit, 10 max).</p></div>
+      <div class="card feature"><div class="ic">☆</div><h3>Saved jobs list</h3><p>Save postings you like, set a status, add notes, and export a spreadsheet with the same columns as the free <a href="https://bigo47025.github.io/job-application-tracker/">Job Application Tracker</a>, or a file that tracker opens.</p></div>
+      <div class="card feature"><div class="ic">◐</div><h3>Side panel or sidebar</h3><p>Uses the side panel in Chrome and Edge and the sidebar in Firefox, so it stays open while you browse. Other browsers get the same panel as a popup.</p></div>
+      <div class="card feature"><div class="ic">⚑</div><h3>Optional page button</h3><p>Off by default. If you turn it on, a small “Similar jobs” button appears on common job sites. Your browser asks permission for just those sites first.</p></div>
+    </div>
+  </div></section>
+
+  <section class="block" id="demo"><div class="wrap">
+    <h2>Try the panel right here</h2>
+    <p class="sub">This is the real panel, running in demo mode with a sample job filled in (a made-up company). Change the title, flip the filters, and click a link.</p>
+    <div class="demo">
+      <iframe src="extension/panel/panel.html?demo=1" title="Job Finder panel demo" loading="lazy"></iframe>
+      <div>
+        <h3>Boards it searches</h3>
+        <div class="boards"><span>LinkedIn Jobs</span><span>Indeed</span><span>Google Jobs search</span><span>ZipRecruiter</span><span>Glassdoor</span><span>USAJOBS</span><span>Wellfound</span><span>We Work Remotely</span><span>Remote OK</span><span>Remotive</span></div>
+        <p class="hint">Board names are used only to label the links. Job Finder is not affiliated with any job board.</p>
+        <h3 style="margin-top:22px">What it will never do</h3>
+        <ul class="nots">
+          <li>Apply, fill in or submit forms</li><li>Read or copy search results</li>
+          <li>Track you or use analytics</li><li>Load code from the internet</li>
+          <li>Read pages you did not open it on</li><li>Need an account</li>
+        </ul>
+        <div class="shots" style="margin-top:22px;grid-template-columns:1fr 1fr">
+          <figure><img src="docs/screenshots/saved.png" alt="Saved jobs list with statuses and export buttons" loading="lazy"><figcaption>Saved jobs and export</figcaption></figure>
+          <figure><img src="docs/screenshots/badge.png" alt="Optional Similar jobs button on a job posting" loading="lazy"><figcaption>Optional page button</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="block" id="install"><div class="wrap">
+    <h2>How to install</h2>
+    <p class="sub">Job Finder is not in the browser stores yet, so you install it from the download. It takes about two minutes. Want a job posting to test it on? Use <a href="demo-job.html">this sample posting</a>.</p>
+    <div class="two">
+      <div>
+        <h3>Chrome or Edge</h3>
+        <ol class="steps">
+          <li>Download <b>job-finder-chrome</b> from the <a href="https://github.com/Bigo47025/job-finder-extension/releases/latest">latest release</a> and unzip it into a folder you will keep.</li>
+          <li>Go to <code>chrome://extensions</code> (Edge: <code>edge://extensions</code>) and switch on <b>Developer mode</b>.</li>
+          <li>Click <b>Load unpacked</b> and pick the unzipped folder.</li>
+          <li>Click the puzzle-piece icon and pin <b>Job Finder</b>. Open a job posting and click it.</li>
+        </ol>
+      </div>
+      <div>
+        <h3>Firefox</h3>
+        <ol class="steps">
+          <li>Download <b>job-finder-firefox</b> from the <a href="https://github.com/Bigo47025/job-finder-extension/releases/latest">latest release</a> (keep it zipped).</li>
+          <li>Go to <code>about:debugging#/runtime/this-firefox</code>.</li>
+          <li>Click <b>Load Temporary Add-on…</b> and pick the zip file.</li>
+          <li>Open a job posting and click the Job Finder toolbar button. Firefox removes temporary add-ons when it restarts, so repeat this after a restart (until it is in the Firefox Add-ons store).</li>
+        </ol>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="block"><div class="wrap two">
+    <div><h2>Privacy</h2><p>No data leaves your browser. Saved jobs and settings live in your browser’s extension storage until you delete them. Read the <a href="privacy.html">privacy policy</a>.</p></div>
+    <div><h2>Open source</h2><p>All code is on <a href="https://github.com/Bigo47025/job-finder-extension">GitHub</a> under the MIT license, with unit tests for the job detection and a browser test that loads the extension in Chrome.</p></div>
+  </div></section>
+</main>
+<footer class="family">
+  <span>Free career toolkit:</span>
+  <a href="https://bigo47025.github.io/resume-builder/">Resume Builder</a><span class="sep">·</span>
+  <a href="https://bigo47025.github.io/cover-letter-builder/">Cover Letter Builder</a><span class="sep">·</span>
+  <a href="https://bigo47025.github.io/job-application-tracker/">Job Application Tracker</a><span class="sep">·</span>
+  <a href="https://bigo47025.github.io/job-finder-extension/" aria-current="page">Job Finder Extension</a><span class="sep">·</span>
+  <a href="https://bigo47025.github.io/job-post-decoder/">Job Post Decoder</a><span class="sep">·</span>
+  <a href="https://bigo47025.github.io/interview-prep-cards/">Interview Prep Cards</a><span class="sep">·</span>
+  <a href="https://github.com/Bigo47025/job-finder-extension">Source on GitHub</a>
+  <span class="sep">·</span><span>MIT licensed, no ads, no tracking</span>
+</footer>
+</body>
+</html>

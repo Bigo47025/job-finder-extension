@@ -1,0 +1,14 @@
+[
+  {"file":"jsonld-careers.html","url":"https://careers.lumenridge.example/jobs/482","expect":{"isJob":true,"source":"json-ld","title":"Senior Data Analyst","company":"Lumen Ridge Labs","location":"Remote","remote":true}},
+  {"file":"jsonld-onsite.html","url":"https://maplehollow.example/careers/rn-nights","expect":{"isJob":true,"source":"json-ld","title":"Registered Nurse (Night Shift)","company":"Maple Hollow Clinic","location":"Springfield, IL","remote":false}},
+  {"file":"greenhouse.html","url":"https://boards.greenhouse.io/acmerobotics/jobs/4012345","expect":{"isJob":true,"source":"greenhouse","title":"Backend Engineer","company":"Acme Robotics","location":"Austin, TX","remote":false}},
+  {"file":"lever.html","url":"https://jobs.lever.co/brightleaf-studio/3f2a9c1e-0000-4000-8000-123456789abc","expect":{"isJob":true,"source":"lever","title":"Product Designer","company":"Brightleaf Studio","location":"Remote - US","remote":true}},
+  {"file":"workday.html","url":"https://northwind.wd5.myworkdayjobs.com/en-US/Careers/job/Dayton-OH/Maintenance-Technician-II_R-10442","expect":{"isJob":true,"source":"workday","title":"Maintenance Technician II","company":"Northwind","location":"Dayton, OH","remote":false}},
+  {"file":"ashby.html","url":"https://jobs.ashbyhq.com/orbitly/9b1d2c3e-aaaa-4bbb-8ccc-0123456789ab","expect":{"isJob":true,"source":"ashby","title":"Customer Success Manager","company":"Orbitly","location":"New York, NY (Hybrid)","remote":false}},
+  {"file":"smartrecruiters.html","url":"https://jobs.smartrecruiters.com/PinecrestSupply/7430000123-warehouse-associate","expect":{"isJob":true,"source":"smartrecruiters","title":"Warehouse Associate","company":"Pinecrest Supply Co.","location":"Columbus, OH, United States","remote":false}},
+  {"file":"icims.html","url":"https://careers-harborview.icims.com/jobs/5521/staff-accountant/job","expect":{"isJob":true,"source":"icims","title":"Staff Accountant","company":"Harborview","location":"US-FL-Tampa","remote":false}},
+  {"file":"indeed.html","url":"https://www.indeed.com/viewjob?jk=0a1b2c3d4e5f6789","expect":{"isJob":true,"source":"indeed","title":"Customer Service Representative","company":"Bluebird Home Goods","location":"Charlotte, NC","remote":false}},
+  {"file":"linkedin.html","url":"https://www.linkedin.com/jobs/view/3900000001/","expect":{"isJob":true,"source":"linkedin","title":"Software Engineer","company":"Riverstone Analytics","location":"Seattle, WA","remote":false}},
+  {"file":"title-fallback.html","url":"https://careers.cedarvalley.example/jobs/88","expect":{"isJob":true,"source":"page-title","title":"Forklift Operator","company":"Cedar Valley Foods","location":"Omaha, NE","remote":false}},
+  {"file":"not-a-job.html","url":"https://simmerandspoon.example/recipes/weeknight-chili","expect":{"isJob":false}}
+]
