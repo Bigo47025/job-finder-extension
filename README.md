@@ -93,9 +93,10 @@ npm test               # 20 unit tests: extractors on 12 fixture pages, links, e
 npm run build          # build-chrome/, build-firefox/ and release/*.zip
 npm run lint           # web-ext lint (Firefox package: 0 errors)
 npm run test:e2e       # loads the extension in Chrome and checks detection, badge, panel links and saving
+npm run test:firefox   # the same checks in real Firefox, plus the sidebar and toolbar badge (21 checks)
 ```
 
-The e2e test needs Chrome (set `CHROME_PATH` if it is not at `/usr/bin/google-chrome`). It uses a test copy of the build with access to the local test server only.
+The e2e tests need Chrome (set `CHROME_PATH` if it is not at `/usr/bin/google-chrome`) and, for the Firefox run, a recent Firefox (tested on 153 ESR; set `FIREFOX_PATH`). Run `npm run build` first. They use a test copy of the build with access to the local test server only.
 
 ## Project structure
 
@@ -134,7 +135,8 @@ job-finder-extension/
 │   └── screenshots.cjs  # captures the README screenshots
 ├── tests/
 │   ├── e2e/
-│   │   └── extension.e2e.cjs  # loads the extension in Chrome and checks it
+│   │   ├── extension.e2e.cjs  # loads the extension in Chrome and checks it
+│   │   └── firefox.e2e.cjs  # installs the Firefox build in real Firefox and checks it
 │   ├── fixtures/  (13 files)  # made-up job pages for each site type
 │   └── unit/
 │       ├── extract.test.js  # extractor tests on the fixtures
